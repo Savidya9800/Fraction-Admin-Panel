@@ -12,6 +12,12 @@ An **admin dashboard** built with **Next.js 15, React 19, TailwindCSS, Zustand, 
 
 ---
 
+## 📸 Preview
+
+<img width="1914" height="908" alt="Image" src="https://github.com/user-attachments/assets/65cc90b4-6511-4f03-9f61-14a51cacd7f8" />
+
+---
+
 ## 📦 Features
 
 - 🔑 Authentication with **NextAuth.js**
